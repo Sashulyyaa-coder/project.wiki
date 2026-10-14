@@ -1,1 +1,9 @@
-Welcome to the project wiki!
+# Wiki проекта «Комплимент-бот»
+
+## Материалы проекта
+
+- [Идеи](Ideas)
+- [Концепция проекта](Concept)
+- [Стейкхолдеры](Stakeholders)
+- [Команда (Team)](Team)
+- [Процесс разработки (Development)](Development)
