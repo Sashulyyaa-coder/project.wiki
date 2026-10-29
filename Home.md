@@ -7,3 +7,4 @@
 - [Стейкхолдеры](Stakeholders)
 - [Команда (Team)](Team)
 - [Процесс разработки (Development)](Development)
+- [Функциональные требования (Requirements)](Requirements)
