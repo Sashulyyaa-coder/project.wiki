@@ -8,3 +8,4 @@
 - [Команда (Team)](Team)
 - [Процесс разработки (Development)](Development)
 - [Функциональные требования (Requirements)](Requirements)
+- [Нефункциональные требования (Non-functional-requirements)](Non-functional-requirements)
