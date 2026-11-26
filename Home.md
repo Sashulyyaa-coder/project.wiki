@@ -13,3 +13,4 @@
 - [Структурная декомпозиция (WBS)](WBS)
 - [Бэклог проекта (Backlog)](Backlog)
 - [Оценка и расписание (Estimation)](Estimation)
+- [Бюджет и смета](Budget)
