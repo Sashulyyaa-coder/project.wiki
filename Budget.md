@@ -8,7 +8,7 @@
 
 ## Расчётная таблица
 
-[Открыть смету в Google Sheets](https://docs.google.com/spreadsheets/d/1mYFgEN8ykzVGOr6VW5FLt1KVacWWJhlXwUPrhOkI-JQ/edit)
+[Открыть смету в Google Sheets](https://docs.google.com/spreadsheets/d/1p6gBlzp3SJvv5GDQou8i6BF9MsbzPEhAAwM586dT7-0/edit?usp=sharing)
 
 Таблица содержит детализацию оценки и формулы расчёта по задачам.
 
