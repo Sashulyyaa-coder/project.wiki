@@ -14,3 +14,4 @@
 - [Бэклог проекта (Backlog)](Backlog)
 - [Оценка и расписание (Estimation)](Estimation)
 - [Бюджет и смета](Budget)
+- [Публикация документации (Pages)](Pages)
