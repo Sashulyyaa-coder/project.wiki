@@ -13,6 +13,6 @@
 
 ## Пример успешной публикации
 
-[Зелёный запуск workflow в GitHub Actions](https://github.com/Sashulyyaa-coder/project/actions/runs/48361442581).
+[Зелёный запуск workflow после обновления документации](https://github.com/Sashulyyaa-coder/project/actions/runs/48617594503).
 
 Команды Telegram-бота пока не реализованы.
