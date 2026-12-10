@@ -9,4 +9,10 @@
 - [Руководство пользователя](https://sashulyyaa-coder.github.io/project/user-guide.html) — планируемые сценарии работы.
 - [Частые вопросы](https://sashulyyaa-coder.github.io/project/faq.html) — ответы о состоянии проекта.
 
-Сайт собирается и публикуется автоматически GitHub Actions при изменениях в ветке `main`. Workflow: [Deploy docs to GitHub Pages](https://github.com/Sashulyyaa-coder/project/blob/main/.github/workflows/pages.yml). Команды Telegram-бота пока не реализованы.
+Сайт собирается и публикуется автоматически GitHub Actions при изменениях в ветке `main`. Workflow: [Deploy docs to GitHub Pages](https://github.com/Sashulyyaa-coder/project/blob/main/.github/workflows/pages.yml).
+
+## Пример успешной публикации
+
+[Зелёный запуск workflow в GitHub Actions](https://github.com/Sashulyyaa-coder/project/actions/runs/48361442581).
+
+Команды Telegram-бота пока не реализованы.
